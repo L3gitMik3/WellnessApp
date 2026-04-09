@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NutritionAdvice">
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nutrition Advice"
+        android:textSize="30sp"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:padding="5sp"
+        android:layout_margin="4sp"
+        android:background="@color/black"
+        android:textColor="@color/white"
+        android:layout_marginTop="20dp"
+        />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/image6"
+        android:scaleType="center"
+        android:layout_margin="10dp"
+
+        />
+
+    <!--TEXT FOR DESCRIPTION-->
+    <TextView
+        android:layout_width="match_parent"
+        android:padding="5sp"
+        android:layout_margin="4sp"
+        android:layout_height="wrap_content"
+        android:text="The following foods are healthy \n\t 1. Scewers \n\t 2. Rice \n\t 3. Mushrooms \n\t 4.Vegetables"
+        android:textSize="25dp"
+        android:textStyle="italic"
+        />
+
+
+</LinearLayout>
+

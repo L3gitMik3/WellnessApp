@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">WellnessApp_Mike</string>
+    <!--    <string name="meditation_name">-->
+    <!--        Meditation\n-->
+    <!--    Finding Your Calm: The Science-Backed Benefits of Meditation\n-->
+    <!--In our fast-paced world, meditation has shifted from a mystical practice to a scientifically validated tool for better living. It isn't about "turning off" your thoughts; it’s about observing them without judgment. Here is how sitting in silence can transform your health.\n\n\n-->
+    <!--   1.Reduces Chronic Stress \n\n-->
+    <!--    Meditation lowers levels of cortisol, the body’s primary stress hormone. By triggering the "relaxation response," it helps the nervous system shift out of fight-or-flight mode, preventing long-term wear and tear on your body.\n-->
+    <!--    2.Enhances Emotional Health \n\n-->
+    <!--    Regular practice can lead to a more positive outlook on life. Studies show that mindfulness meditation decreases inflammatory chemicals called cytokines, which are often released in response to stress and can impact your overall mood.\n-->
+    <!--    3.Improves Focus and Attention \n\n-->
+    <!--    Think of meditation as weightlifting for your brain. It increases the strength and endurance of your attention span. Even a few minutes a day can help you stay centered and reduce the mental "noise" that leads to multitasking and burnout.\n-->
+    <!--    4.Promotes Better Sleep \n\n-->
+    <!--    By helping you redirect racing thoughts that often lead to insomnia, meditation prepares the body for deep rest. It encourages a physical state of calm that makes it easier to fall—and stay—asleep naturally.\n-->
+    <!--    5.Lowers Blood Pressure\n\n-->
+    <!--    Meditation reduces the strain on the heart by relaxing the nerve signals that coordinate heart function and blood vessel tension. Over time, this can reduce the risk of cardiovascular disease.\n-->
+    <!--    6.Boosts Immune Function\n\n-->
+    <!--    Research suggests that mindfulness can increase the activity of natural killer cells, which help fight off viruses and bacteria. A calm mind truly does lead to a more resilient body.\n-->
+    <!--Starting with just five minutes a day can yield noticeable results. Whether you’re looking for mental clarity or physical healing, the path begins with a single breath.\n-->
+    <!--    </string>-->
+    <!--    <string name="hydration_benefits">-->
+    <!--        Drink Up:\n\n The Essential Health Benefits of Proper Hydration \n-->
+    <!--Water is the fuel that keeps every system in your body running. Since we are made of about 60% water, staying hydrated isn't just about quenching thirst—it's about biological efficiency. Here is why hitting your daily water goals is a game-changer. \n\n\n-->
+
+    <!--    Boosts Physical Performance \n\n-->
+    <!--    During intense exercise or high heat, losing just 2% of your body’s water content can lead to fatigue and reduced motivation. Staying hydrated ensures your muscles and joints stay lubricated and your body temperature remains regulated. \n-->
+    <!--    Enhances Brain Function \n\n-->
+    <!--    Even mild dehydration can impair your memory, mood, and concentration. Proper fluid intake keeps your brain cells energized, helping you stay mentally sharp and preventing the "brain fog" that often leads to afternoon slumps. \n-->
+    <!--    Aids Digestion and Weight Management \n\n-->
+    <!--    Water is crucial for breaking down food and preventing constipation. Furthermore, drinking water before meals can increase satiety, helping you feel fuller and making it easier to manage your calorie intake throughout the day. \n-->
+    <!--    Supports Kidney Health \n\n-->
+    <!--    Your kidneys filter waste from your blood, and they need plenty of fluid to do it. Adequate hydration dilutes the concentration of minerals that lead to kidney stones and helps flush out toxins and excess salts efficiently. \n-->
+    <!--    Promotes Glowing Skin \n\n-->
+    <!--    While it isn't a miracle cure for aging, hydration improves skin elasticity and moisture. When you are well-hydrated, your skin looks more vibrant and can better flush out the impurities that contribute to dullness or breakouts. \n-->
+    <!--    Prevents and Treats Headaches \n\n-->
+    <!--    Dehydration is one of the most common triggers for migraines and tension headaches. Increasing your water intake is a natural and effective way to reduce the frequency and intensity of head pain without reaching for medication. \n-->
+    <!--    </string>-->
+</resources>
