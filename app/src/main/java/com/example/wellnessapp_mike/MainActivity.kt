@@ -42,6 +42,7 @@ class MainActivity : AppCompatActivity() {
             val intent  = Intent(applicationContext, HealthyRecipe::class.java)
             startActivity(intent)
             showInterstitialAd()
+
         }
 //        find view by id of the nutrition value
         val nutritionAdvice =findViewById<Button>(R.id.nutrition_advice);
